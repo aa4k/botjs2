@@ -1,0 +1,13 @@
+{
+  "name": "backrooms-moderator",
+  "version": "1.0.0",
+  "description": "Made by w4lk - BuLaban",
+  "main": "backrooms_bot.js",
+  "scripts": {
+    "start": "node backrooms_bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "dotenv": "^17.4.2"
+  }
+}
